@@ -26,7 +26,7 @@ This mini-project is part of the **SPROuT Day 2: ANALYSE** session, where you le
 
 ## How to start
 
-Download the project from its [latest release](https://github.com/CUNI-SPRouT/Day2-mini_project/releases/latest): under **Assets**, click **Source code (zip)**, then unzip it. Make the folder an RStudio project: **File > New Project > Existing Directory**, then choose the unzipped folder (in Positron, **File > Open Folder** works the same). Then work through the tasks below with your group.
+Download the project from its [latest release](https://github.com/CUNI-SPRouT/Day2-mini_project/releases/latest): under **Assets**, click **Source code (zip)**, then unzip it. Make the folder an RStudio project: **File > New Project > Existing Directory**, then choose the unzipped folder (in Positron, open the folder with **File > Open Folder**). Then work through the tasks below with your group.
 
 ## 🎯 Objective
 
@@ -84,6 +84,7 @@ You have **20 minutes** in class. In your group, aim for the core:
 1. Set up the folder structure and move the data into it
 2. Replace the absolute paths with `{here}`
 3. Clean one script, which is the one you post
+4. Post the folder tree and the script to the forum (see Deliverables)
 
 If you have time, or after class: split the analysis into more scripts and fix the remaining issues.
 
