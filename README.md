@@ -16,7 +16,7 @@
 |:---:|:---:|:---:|
 | [![day: 2 of 5](https://img.shields.io/badge/day-2_of_5-357A3B?style=flat-square&labelColor=1E2A22)](https://cuni-sprout.github.io/day2/) | ![language: R](https://img.shields.io/badge/language-R-226F87?style=flat-square&labelColor=1E2A22&logo=r&logoColor=F3EFE3) | ![difficulty: beginner](https://img.shields.io/badge/difficulty-beginner-357A3B?style=flat-square&labelColor=1E2A22) |
 | ![type: mini project](https://img.shields.io/badge/type-mini_project-1A5E58?style=flat-square&labelColor=1E2A22) | ![tools: tidyverse · dplyr](https://img.shields.io/badge/tools-tidyverse_%C2%B7_dplyr-226F87?style=flat-square&labelColor=1E2A22) | ![⚠️: intentionally messy](https://img.shields.io/badge/⚠️-intentionally_messy-B54A33?style=flat-square&labelColor=1E2A22) |
-| ![topic: Clean code](https://img.shields.io/badge/topic-Clean_code-1A5E58?style=flat-square&labelColor=1E2A22) | ![duration: 20–30 min](https://img.shields.io/badge/duration-20%E2%80%9330_min-226F87?style=flat-square&labelColor=1E2A22) | [![Licence: CC BY 4.0 for content, MIT for code](https://img.shields.io/badge/CC_BY_4.0_%C2%B7_MIT_code-1E2A22?style=flat-square)](LICENSE.md) |
+| ![topic: Clean code](https://img.shields.io/badge/topic-Clean_code-1A5E58?style=flat-square&labelColor=1E2A22) | ![duration: 20 min](https://img.shields.io/badge/duration-20_min-226F87?style=flat-square&labelColor=1E2A22) | [![Licence: CC BY 4.0 for content, MIT for code](https://img.shields.io/badge/CC_BY_4.0_%C2%B7_MIT_code-1E2A22?style=flat-square)](LICENSE.md) |
 
 </div>
 
@@ -26,7 +26,7 @@ This mini-project is part of the **SPROuT Day 2: ANALYSE** session, where you le
 
 ## How to start
 
-Download the project from its [latest release](https://github.com/CUNI-SPRouT/Day2-mini_project/releases/latest): under **Assets**, click **Source code (zip)**, then unzip it. Then open the folder in RStudio and work through the tasks below with your group.
+Download the project from its [latest release](https://github.com/CUNI-SPRouT/Day2-mini_project/releases/latest): under **Assets**, click **Source code (zip)**, then unzip it. Make the folder an RStudio project: **File > New Project > Existing Directory**, then choose the unzipped folder (in Positron, **File > Open Folder** works the same). Then work through the tasks below with your group.
 
 ## 🎯 Objective
 
@@ -79,8 +79,13 @@ After fixing the project, post to [the Day 2 mini-project thread of the forum](h
 
 ## ⏱️ Time Allocation
 
-- **20 minutes**: Fix the code in groups
-- **5 minutes**: Prepare deliverables
+You have **20 minutes** in class. In your group, aim for the core:
+
+1. Set up the folder structure and move the data into it
+2. Replace the absolute paths with `{here}`
+3. Clean one script, which is the one you post
+
+If you have time, or after class: split the analysis into more scripts and fix the remaining issues.
 
 ## 💡 Tips
 
@@ -93,7 +98,7 @@ After fixing the project, post to [the Day 2 mini-project thread of the forum](h
 - Apply script structure with headers and sections
 - Use `snake_case` for all variable names
 - Add comments that explain "why" not "what"
-- Convert nested functions to pipes (`%>%`)
+- Convert nested functions to pipes (`|>`)
 - Use {dplyr} and {tidyr} instead of base R subsetting
 - Create new objects instead of overwriting
 - Add new columns instead of replacing existing ones
