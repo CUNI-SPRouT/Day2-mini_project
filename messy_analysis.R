@@ -1,10 +1,8 @@
 # Messy dune analysis script
 
-library(vegan)
-
 # load data
-d<-read.csv("C:/Users/SomeUser/Desktop/Project/dune_data.csv",row.names=1)
-d.env<-read.csv("C:/Users/SomeUser/Desktop/Project/dune_env_data.csv")
+d<-read.csv("C:/Users/SomeUser/Desktop/Project/data_dune.csv",row.names=1)
+d.env<-read.csv("C:/Users/SomeUser/Desktop/Project/data_dune_env.csv")
 
 # calculate richness
 d$SR<-apply(d,1,function(x){sum(x>0)})
