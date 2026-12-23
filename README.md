@@ -26,11 +26,11 @@ This mini-project is part of the **SPROuT Day 2: ANALYSE** session, where you le
 
 ## How to start
 
-Download the project from its [latest release](https://github.com/CUNI-SPRouT/Day2-mini_project/releases/latest): under **Assets**, click **Source code (zip)**, then unzip it. Make the folder an RStudio project: **File > New Project > Existing Directory**, then choose the unzipped folder (in Positron, open the folder with **File > Open Folder**). Then work through the tasks below with your group.
+Work on one laptop per group. Download the project from its [latest release](https://github.com/CUNI-SPRouT/Day2-mini_project/releases/latest): under **Assets**, click **Source code (zip)**, then unzip it. Make the folder an RStudio project: **File > New Project > Existing Directory**, then choose the unzipped folder (in Positron, open the folder with **File > Open Folder** and create an empty file called `.here` in it, so that `{here}` finds the project). Then work through the tasks below with your group.
 
 ## 🎯 Objective
 
-Apply everything you learned today to fix a messy ecological data analysis project. Work in groups to transform poor code into clean, reproducible, well-structured analysis.
+Apply everything you learned today to fix a messy ecological data analysis project. Work in your group, on one laptop, to transform poor code into clean, reproducible, well-structured analysis.
 
 ## 📋 The Scenario
 
@@ -60,7 +60,7 @@ The current project has multiple issues spanning both Day 1 and Day 2 concepts:
 
 ## 🎓 Deliverables
 
-After fixing the project, post to [the Day 2 mini-project thread of the forum](https://cuni-sprout.github.io/go/day2-mini/):
+After fixing the project, post one reply per group to [the Day 2 mini-project thread of the forum](https://cuni-sprout.github.io/go/day2-mini/):
 
 1. **Folder structure** - Run and copy output of:
 
@@ -69,7 +69,7 @@ After fixing the project, post to [the Day 2 mini-project thread of the forum](h
    fs::dir_tree()
    ```
 
-2. **One example script** - Copy the full contents of your best-fixed script (e.g., `02_process_data.R`) in a markdown code block:
+2. **One example script** - Copy the full contents of one fixed script that runs on its own (e.g., your cleaned `messy_analysis.R`) in a markdown code block:
 
    ````markdown
    ```r
@@ -86,12 +86,13 @@ You have **20 minutes** in class. In your group, aim for the core:
 3. Clean one script, which is the one you post
 4. Post the folder tree and the script to the forum (see Deliverables)
 
+**Done when:** after you restart R (**Session > Restart R**), the script you post runs from top to bottom without errors.
+
 If you have time, or after class: split the analysis into more scripts and fix the remaining issues.
 
 ## 💡 Tips
 
 ### Getting Started
-- Create a proper R project first (`.Rproj` file)
 - Set up the folder structure (`Data/Input/`, `Data/Processed/`, `R/`, etc.)
 - Move raw data to `Data/Input/` and NEVER modify it
 
@@ -105,8 +106,9 @@ If you have time, or after class: split the analysis into more scripts and fix t
 - Add new columns instead of replacing existing ones
 
 ### Collaboration
+- Work on one laptop per group. One person types; the others read the instructions, find what to change and check each step.
+- Change who types every five minutes, so that everyone has a turn.
 - Discuss with your group which changes are most important
-- Divide the work: one person on structure, others on code
 - Focus on Day 2 concepts (code style, immutability, pipes, tidyverse)
 
 ## 🆘 If You Get Stuck
