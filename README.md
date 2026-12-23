@@ -69,7 +69,7 @@ After fixing the project, post one reply per group to [the Day 2 mini-project th
    fs::dir_tree()
    ```
 
-2. **One example script** - Copy the full contents of your best-fixed script (e.g., `02_process_data.R`) in a markdown code block:
+2. **One example script** - Copy the full contents of your best-fixed script (e.g., your cleaned `messy_analysis.R`, a script that runs on its own) in a markdown code block:
 
    ````markdown
    ```r
